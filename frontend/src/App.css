@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+  min-height: 100vh;
+}
+
+.contenedor {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.tarjeta {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: #1565c0;
+  text-align: center;
+  font-size: 55px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 90px;
+  resize: none;
+}
+
+button {
+  border: none;
+  background: #1565c0;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #0d47a1;
+}
+
+h2 {
+  color: #333333;
+  border-bottom: 2px solid #1565c0;
+  padding-bottom: 10px;
+}
+
+.mensaje-vacio {
+  text-align: center;
+  color: #777777;
+}
+
+.lista-tareas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tarea {
+  border: 1px solid #dddddd;
+  border-left: 6px solid #1565c0;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background: #f9f9f9;
+}
+
+.tarea h3 {
+  margin: 0;
+  color: #222222;
+}
+
+.tarea p {
+  color: #555555;
+}
+
+.tarea span {
+  font-weight: bold;
+  color: #1565c0;
+}
+
+.completada {
+  border-left-color: #2e7d32;
+  background: #e8f5e9;
+}
+
+.completada span {
+  color: #2e7d32;
+}
+
+.acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eliminar {
+  background: #c62828;
+}
+
+.eliminar:hover {
+  background: #8e0000;
+}
